@@ -1,0 +1,116 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Demonstração Orbit — Salão Liu Espaço Novo</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0d0a0b;color:#f5ece8;font-family:Manrope,system-ui}
+.demo{background:linear-gradient(90deg,#b76e79,#e0a899);color:#1a0f12;text-align:center;font-weight:800;padding:10px 14px;font-size:14px}
+.hero{position:relative;min-height:72vh;display:flex;align-items:flex-end;background:linear-gradient(180deg,rgba(13,10,11,.25),#0d0a0b 92%),url(assets/hero.jpg) center/cover}
+.hero-in{max-width:1080px;margin:auto;width:100%;padding:28px 20px 44px}
+.logo{width:118px;height:118px;border-radius:50%;border:2px solid #e0a899;object-fit:cover}
+h1{font-family:"Cormorant Garamond",serif;font-size:clamp(44px,9vw,84px);line-height:.95;margin:14px 0 6px;font-weight:600}
+h1 em{color:#e8b4a6}.sub{max-width:620px;color:#e8d8d2;font-size:17px;line-height:1.55}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.chip{border:1px solid #6b4a4f;background:rgba(0,0,0,.45);padding:7px 12px;border-radius:99px;font-size:13px}
+.wrap{max-width:1080px;margin:auto;padding:10px 20px 70px}
+.explain{background:#1b1417;border:1px solid #4a3238;border-radius:18px;padding:18px;line-height:1.6}
+.explain b{color:#e8b4a6}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 16px;position:sticky;top:0;background:#0d0a0b;padding:10px 0;z-index:5}
+.tab{border:1px solid #6b4a4f;background:#1b1417;color:#f5ece8;padding:12px 16px;border-radius:99px;font-weight:800;cursor:pointer}
+.tab.on{background:#e0a899;color:#1a0f12;border-color:#e0a899}
+.view{display:none}.view.on{display:block}
+.label{display:inline-block;background:#e0a899;color:#1a0f12;font-weight:800;font-size:12px;letter-spacing:.08em;padding:5px 10px;border-radius:99px;text-transform:uppercase}
+h2{font-family:"Cormorant Garamond",serif;font-size:40px;margin:10px 0 6px}.muted{color:#cbb4ac;line-height:1.6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:18px}
+.card{background:#1b1417;border:1px solid #3d2a2f;border-radius:18px;overflow:hidden}
+.card img{width:100%;height:210px;object-fit:cover}.card div{padding:16px}.card h3{margin:0 0 6px;font-size:19px}
+button.cta{background:#e0a899;color:#1a0f12;border:0;padding:13px 18px;border-radius:12px;font-weight:800;cursor:pointer;width:100%}
+.slot{border:1px solid #6b4a4f;background:#241a1e;color:#fff;padding:11px;border-radius:10px;cursor:pointer;font-weight:700}
+.slot.sel{background:#e0a899;color:#1a0f12}.slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:8px;margin:14px 0}
+input{width:100%;padding:13px;border-radius:12px;border:1px solid #6b4a4f;background:#120d0f;color:#fff;margin:8px 0}
+.panel{background:#171114;border:1px solid #3d2a2f;border-radius:18px;padding:18px;margin-top:16px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #332429;flex-wrap:wrap}
+.badge{background:#3d2a2f;padding:4px 9px;border-radius:99px;font-size:12px;font-weight:800}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}.kpi{background:#1b1417;border:1px solid #3d2a2f;border-radius:16px;padding:18px}.kpi b{font-size:30px;color:#e8b4a6;display:block}
+.wa{max-width:430px;margin:18px auto;background:#0b141a;border-radius:22px;padding:16px;border:1px solid #2a3942}
+.bubble{background:#005c4b;padding:12px 14px;border-radius:14px;margin:10px 0;line-height:1.5}.bubble.in{background:#1f2c34}
+.stamps{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.stamp{width:42px;height:42px;border-radius:50%;border:2px dashed #b76e79;display:grid;place-items:center;font-weight:800}.stamp.full{background:#e0a899;color:#1a0f12;border-style:solid}
+small{color:#a98f88}footer{text-align:center;color:#a98f88;padding:26px;line-height:1.6}
+</style></head><body>
+<div class="demo">DEMONSTRAÇÃO ORBIT — isto não é um site à venda. É só para você ver como sua cliente agenda e como você, dona, acompanha tudo.</div>
+<header class="hero"><div class="hero-in">
+<img class="logo" src="assets/logo.jpg" alt="Logo real Salão Liu Espaço Novo">
+<h1>Salão Liu<br><em>Espaço Novo</em></h1>
+<p class="sub">Especialista em cabelos, no Parque Imperial — Barueri. Botox capilar, mega hair e escova, com agendamento pelo link e confirmação no WhatsApp.</p>
+<div class="chips"><span class="chip">Rua Di Cavalcanti, 147 — Parque Imperial, Barueri</span><span class="chip">@liuborgesmatos</span><span class="chip">9,9 mil seguidores</span></div>
+</div></header>
+<main class="wrap">
+<section class="explain"><b>Como ler esta demonstração:</b> toque nas abas abaixo. <b>“Tela da cliente”</b> é o que sua cliente vê no celular para marcar horário. <b>“Tela da dona”</b> é só sua: agenda do dia, confirmações e dashboard de vendas. Nada aqui está no ar para o público — é um protótipo feito para você avaliar.</section>
+<nav class="tabs">
+<button class="tab on" data-v="cliente">1 · Tela da cliente</button>
+<button class="tab" data-v="dona">2 · Tela da dona</button>
+<button class="tab" data-v="wa">3 · WhatsApp da cliente</button>
+<button class="tab" data-v="dash">4 · Dashboard da dona</button>
+</nav>
+
+<section class="view on" id="cliente">
+<span class="label">Demonstração · visão da cliente</span>
+<h2>É assim que sua cliente marca</h2>
+<p class="muted">Ela abre o link da bio, escolhe o serviço e o horário — sem precisar te chamar e esperar resposta no meio do atendimento.</p>
+<div class="grid">
+<article class="card"><img src="assets/hero.jpg" alt="Cabelo tratado — foto ilustrativa"><div><h3>Botox capilar</h3><p class="muted">Tratamento que você já divulga no Instagram.</p><button class="cta" onclick="pick('Botox capilar')">Quero marcar</button></div></article>
+<article class="card"><img src="assets/mega.jpg" alt="Mega hair — foto ilustrativa"><div><h3>Mega hair</h3><p class="muted">Sua especialidade, com avaliação antes da aplicação.</p><button class="cta" onclick="pick('Mega hair')">Quero marcar</button></div></article>
+<article class="card"><img src="assets/escova.jpg" alt="Escova — foto ilustrativa"><div><h3>Escova</h3><p class="muted">Para os dias de agenda rápida, como você anuncia nos stories.</p><button class="cta" onclick="pick('Escova')">Quero marcar</button></div></article>
+</div>
+<div class="panel" id="book">
+<h3 id="svc">Escolha um serviço acima</h3>
+<div class="slots" id="slots"></div>
+<input id="name" placeholder="Nome da cliente (ex.: Maria)">
+<button class="cta" onclick="confirmBook()">Confirmar horário</button>
+<p id="done" class="muted"></p>
+<small>Fotos de cabelo ilustrativas nesta demonstração. Logo, nome, endereço e serviços são reais do seu Instagram.</small>
+</div>
+<div class="panel"><h3>Cartão fidelidade da cliente</h3><p class="muted">Cada atendimento confirmado carimba. O benefício final quem define é você.</p><div class="stamps" id="stamps"></div></div>
+</section>
+
+<section class="view" id="dona">
+<span class="label">Demonstração · visão da dona — só você vê</span>
+<h2>É assim que você acompanha</h2>
+<p class="muted">Quando a cliente marca na tela anterior, o horário cai aqui na sua agenda. Teste: volte na aba 1, marque um horário e retorne.</p>
+<div class="panel"><h3>Agenda de hoje</h3><div id="agenda"></div></div>
+<div class="panel"><h3>Retornos para lembrar</h3><div class="row"><span>Cliente de botox — retorno em 30 dias</span><span class="badge">lembrete automático</span></div><div class="row"><span>Cliente de mega hair — manutenção</span><span class="badge">lembrete automático</span></div></div>
+</section>
+
+<section class="view" id="wa">
+<span class="label">Demonstração · WhatsApp</span>
+<h2>O que chega para a cliente</h2>
+<div class="wa">
+<div class="bubble in">Oi! Marquei pelo link do Salão Liu 💇</div>
+<div class="bubble" id="waMsg">Olá! Seu horário no Salão Liu Espaço Novo está confirmado. Rua Di Cavalcanti, 147 — Parque Imperial, Barueri. Qualquer mudança, é só responder aqui.</div>
+<div class="bubble">Lembrete: amanhã é seu horário. Te esperamos!</div>
+</div>
+<p class="muted" style="text-align:center">Confirmação e lembrete automáticos — menos falta, menos conversa manual.</p>
+</section>
+
+<section class="view" id="dash">
+<span class="label">Demonstração · dashboard da dona</span>
+<h2>Suas vendas num olhar</h2>
+<p class="muted">Números fictícios só para demonstrar a tela.</p>
+<div class="kpis">
+<div class="kpi"><b id="kAg">18</b>agendamentos na semana</div>
+<div class="kpi"><b>3</b>retornos lembrados</div>
+<div class="kpi"><b>92%</b>confirmações no WhatsApp</div>
+<div class="kpi"><b>5</b>clientes fidelidade ativas</div>
+</div>
+<div class="panel"><h3>Serviços mais procurados</h3><div class="row"><span>Botox capilar</span><b>8</b></div><div class="row"><span>Escova</span><b>6</b></div><div class="row"><span>Mega hair</span><b>4</b></div></div>
+</section>
+</main>
+<footer>Protótipo Orbit feito para o Salão Liu Espaço Novo · Demonstração, não é site publicado para clientes.<br>Orbit — Barueri/SP</footer>
+<script>
+let service='',slot='',agenda=[['09:00','Cliente exemplo','Escova'],['11:00','Cliente exemplo','Botox capilar'],['14:30','Cliente exemplo','Mega hair']],stamps=3;
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab,.view').forEach(e=>e.classList.remove('on'));t.classList.add('on');document.getElementById(t.dataset.v).classList.add('on')});
+const times=['09:00','10:30','13:00','15:00','16:30','18:00'];
+function renderSlots(){slots.innerHTML=times.map(t=>`<button class="slot ${t===slot?'sel':''}" onclick="slot='${t}';renderSlots()">${t}</button>`).join('')}
+function pick(s){service=s;svc.textContent=s+' — escolha o horário';book.scrollIntoView({behavior:'smooth'})}
+function renderAgenda(){agendaEl=document.getElementById('agenda');agendaEl.innerHTML=agenda.map(a=>`<div class="row"><span><b>${a[0]}</b> · ${a[1]}</span><span class="badge">${a[2]}</span></div>`).join('')}
+function renderStamps(){stampsEl=document.getElementById('stamps');stampsEl.innerHTML=Array.from({length:8},(_,i)=>`<span class="stamp ${i<stamps?'full':''}">${i+1}</span>`).join('')}
+function confirmBook(){if(!service||!slot){done.textContent='Escolha serviço e horário para testar.';return}let n=name.value.trim()||'Cliente';agenda.push([slot,n,service]);agenda.sort();stamps=Math.min(8,stamps+1);done.textContent=`Pronto, ${n}! ${service} às ${slot} confirmado. Agora abra a aba “2 · Tela da dona” e veja cair na agenda.`;waMsg.textContent=`Olá, ${n}! Seu ${service} no Salão Liu Espaço Novo está confirmado para às ${slot}. Rua Di Cavalcanti, 147 — Parque Imperial, Barueri.`;kAg.textContent=19;renderAgenda();renderStamps()}
+renderSlots();renderAgenda();renderStamps();
+</script></body></html>
